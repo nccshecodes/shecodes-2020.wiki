@@ -1,4 +1,5 @@
 # Guide to creating blogposts
-How to embed tweets
+
+The following wiki provides information on how to create blogposts. 
 
 
